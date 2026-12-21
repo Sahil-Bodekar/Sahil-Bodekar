@@ -1,4 +1,4 @@
-# Hi, I'm [Naam] 👋
+# Hi, I'm Sahil Bodekar 👋
 
 B.Tech student (AI & Data Science) | Java | MERN Stack
 
